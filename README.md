@@ -1,0 +1,2 @@
+# X
+Minimalistic Typing Test
