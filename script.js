@@ -1,3 +1,4 @@
+// --- AUDIO SETUP ---
 const clickSound = new Audio("https://raw.githubusercontent.com/Miodec/monkeytype/master/public/res/audio/typewrite/key1.wav");
 clickSound.volume = 0.4;
 
